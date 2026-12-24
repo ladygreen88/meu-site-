@@ -1,4 +1,4 @@
-# Marca-texto
+# Organizador de Estudo
 
 Organizador de estudos que funciona offline.
 
