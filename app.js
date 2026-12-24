@@ -1,4 +1,4 @@
-const K='marcatexto.v1',$=s=>document.querySelector(s),uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const K='Organizador de Estudo.v1',$=s=>document.querySelector(s),uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const dia=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const base=()=>({mats:[],metas:[],sess:[],tema:'',alvo:120,cfg:{f:25,c:5,l:15,n:4,som:true},t:{modo:'pomo',mat:'',ini:0,acc:0,fase:'f',ciclo:0}});
